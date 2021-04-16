@@ -23,6 +23,10 @@ A Pattern Application is an application that displays the user-selected pattern 
 ![Application Image ](https://github.com/lohithbhargav/Mini_Project_LTTS/blob/main/6_ImagesAndVideos/pic.png)
 
 ### Contribution by
-SF ID: 260839
-Name : Doppalapudi Lohith Bhargav  
-Mail: dlohithbhargav28@gmail.com
+SF ID: **260839** <br />
+Name : _Doppalapudi Lohith Bhargav_  
+Contact : dlohithbhargav28@gmail.com
+
+#### Open for Suggestion and Contribution into this project. 💯 
+
+### Thank you 👍 
