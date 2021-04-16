@@ -1,4 +1,4 @@
-# Pattern Application in SDLC Activity 
+# Pattern Application in SDLC Model
 
 ## Introduction
 A Pattern Application is an application that displays the user-selected pattern with the user given input size. This help to play with the patterns and can learn how to code different pattern with the logic associated with each of them. As patterns are basic logic building blocks for coding skills like competitive coding also required basic analysis which can be gained by this build and playing with this Application.
